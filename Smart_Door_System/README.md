@@ -1,6 +1,6 @@
 # Smart Door System
 
-An automated, facial-recognition smart door lock and opener built on Raspberry Pi to make residential homes safer and more accessible—including for people with mobility challenges.
+An automated, facial-recognition smart door lock and opener built on Raspberry Pi to make residential homes safer and more accessible for people with disabilities. 
 
 ## Demo Video
 
@@ -12,6 +12,9 @@ An automated, facial-recognition smart door lock and opener built on Raspberry P
 * **Instant Email Alerts:** Captures and emails a clear photo of whoever is at the door to keep homeowners informed remotely.
 
 ## System Architecture & Prototype
+
+### Hardware Setup
+![Smart Door System](./Smart_Door_System.png)
 
 ### System Diagram
 ![Visual Diagram](./visual-diagram.png)
