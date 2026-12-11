@@ -14,7 +14,7 @@ An automated, facial-recognition smart door lock and opener built on Raspberry P
 ## System Architecture & Prototype
 
 ### Hardware Setup
-![Smart Door System](./Smart_Door_System.png)
+![Smart Door System](./Smart_Door_System.PNG)
 
 ### System Diagram
 ![Visual Diagram](./visual-diagram.png)
