@@ -33,3 +33,6 @@ An automated, facial-recognition smart door lock and opener built on Raspberry P
 **Software**
 * Python (Thonny IDE)
 * Facial Recognition, Computer Vision & GPIO Control Libraries
+
+## Source Code Availability
+Source code is not publicly available due to university academic integrity policies.
