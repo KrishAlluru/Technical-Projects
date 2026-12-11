@@ -1,8 +1,8 @@
-# UBC Course & Deadline Calendar (`ubcdeadlines.ca`)
+# UBC Course & Deadline Calendar ([`ubcdeadlines.ca`](https://ubcdeadlines.ca))
 
-A community-sourced web calendar built for UBC students to share, browse, and verify course assignments, exams, and study sessions in one place—eliminating the need to cross-check Canvas, Piazza, and separate syllabi.
+A community-sourced web calendar built for UBC students ([ubcdeadlines.ca](https://ubcdeadlines.ca)) to share, browse, and verify course assignments, exams, and study sessions in one place, eliminating the need to cross-check Canvas, Piazza, and separate syllabi.
 
-> **Note:** Built as a 5-person software engineering team project (CPEN 221). Source code is omitted here per course policy; UI views and architecture summary are showcased below.
+Built as a 5-person software engineering team project (CPEN 221)
 
 ---
 
